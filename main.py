@@ -1,6 +1,6 @@
 import os
 
-# The Friday Ship Lie-Off: one line, 140 characters or fewer.
+# The Friday Ship Lie-Off: writes the single entry line (140 characters or fewer) to entry.txt in MAKEFUN_OUTPUT_DIR, defaulting to /output.
 ENTRY = "I'll keep an eye on the dashboard all evening, from the restaurant, on 4% battery."
 
 
